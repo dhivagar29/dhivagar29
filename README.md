@@ -226,7 +226,7 @@ philosophy: "Automate everything. Secure by default. Trust nothing, verify all."
 </div>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/dhivagar29/portfolio-v3/pull/1) in [dhivagar29/portfolio-v3](https://github.com/dhivagar29/portfolio-v3)
+1. 💪 Opened PR [#1](https://github.com/dhivagar29/drift-lens/pull/1) in [dhivagar29/drift-lens](https://github.com/dhivagar29/drift-lens)
 <!--END_SECTION:activity-->
 
 ---
